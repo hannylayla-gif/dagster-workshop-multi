@@ -4,7 +4,7 @@ A Dagster pipeline that ingests customer profile data from a free public API
 and loads it into the shared analytics warehouse, guarded by a data-quality
 check on email formatting.
 
-Built on top of [dagster-workshop-multi](https://github.com/<original-org>/dagster-workshop-multi),
+Built on top of [dagster-workshop-multi](https://github.com/DanielAdif/dagster-workshop-multi),
 a multi-container Dagster workshop — see that repo's README for the base
 architecture (`pipeline_products`, `pipeline_fx`, `pipeline_ml`).
 
